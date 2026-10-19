@@ -424,7 +424,7 @@ export const projects: ProjectsContent = {
       pills: ["Swift", "local LLMs"],
       bio: "A Swift app that migrates your Twitter archive into Day One journal, and does it really well.",
       stats: async () => {
-        const stars = await githubStars("JonathanSeriesX/dayoneXtwitter");
+        const stars = await githubStars("JonathanSeriesX/twixodus");
         return (
           <>
             <span className="star" aria-hidden>
